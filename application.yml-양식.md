@@ -24,4 +24,15 @@ file:
   cdn:
     tweetImage: {cdn url}
 
+spring-doc:
+  api-docs:
+    path: /docs
+
+  swagger-ui:
+    path: /swagger-ui
+    display-request-duration: true
+
+  cache:
+    disabled: true
+
 ```
